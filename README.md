@@ -8,6 +8,14 @@ Built using Python, the pipeline automates the extraction and processing of cons
 
 The project integrates web scraping, data processing, database management, and workflow automation to support more efficient construction industry data collection and monitoring.
 
+**Data Sources**
+
+- BCI Central: Construction industry project listings and information.
+  
+- MPI: Construction and investment-related information from the MPI source.
+
+- Vietnam Embassy: Publicly available construction and investment project information.
+
 **Technology Stack**
 
 - Programming: Python
@@ -20,10 +28,18 @@ The project integrates web scraping, data processing, database management, and w
 
 - Geographic Data Integration: Google Cloud APIs
 
-**Project Scope**
+**Key Components**
 
-Collect construction project information from government and public web sources.
-Retrieve data across Southeast Asian countries and Australia.
-Process and structure extracted information.
-Store collected data in a PostgreSQL database.
-Support automated data collection and database updates.
+Multi-source web scraping.
+
+Data extraction, cleaning, and standardization.
+
+Project classification and information processing.
+
+Relational database storage and management.
+
+Interactive data access and presentation.
+
+**Project Objective**
+
+To streamline construction project information collection from multiple external sources and establish a structured data foundation for construction market research and business intelligence.
